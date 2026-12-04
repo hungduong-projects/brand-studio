@@ -103,6 +103,7 @@ Use these for a brand moment, not for routine controls. Allow at most one per vi
 | The moment | Use | Not when |
 |---|---|---|
 | Draw the eye to one card or offer | `BorderBeam` | Several things compete for attention |
+| Float a bar, control or card over imagery or busy content | `Glass` (or the `.bs-glass` class) | The background is flat; a solid surface reads better |
 | Make one premium action feel physical | `MetalButton` | The brand is quiet or the action is routine |
 | Choose between a few modes with some play | `MagnetTabs` | The switch is a working control in a dense app: use `Tabs` |
 | Rotate a short list of words in a headline | `FlipText` | The words carry facts the person needs |

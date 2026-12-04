@@ -71,6 +71,7 @@ export const catalog: Entry[] = [
   { slug: 'post-thread', exports: ['PostThread'], title: 'Post Thread', category: 'Social', description: 'Posts that answer one another, in order, joined by a line between their avatars.' },
   { slug: 'story-viewer', exports: ['StoryViewer'], title: 'Story Viewer', category: 'Social', description: 'Full-height stories that play in turn under a progress bar each. Tap to step, hold to pause.' },
   { slug: 'border-beam', exports: ['BorderBeam'], title: 'Border Beam', category: 'Effects', description: 'A light that travels around the edge of a card.', base: 'HTMLAttributes<HTMLDivElement>' },
+  { slug: 'glass', exports: ['Glass'], title: 'Glass', category: 'Effects', description: 'A clear glass surface with a lit rim, whose edge bends what is behind it.', base: 'HTMLAttributes<HTMLElement>' },
   { slug: 'metal-button', exports: ['MetalButton'], title: 'Metal Button', category: 'Effects', description: 'A brushed-metal button whose sheen follows the pointer.', base: 'ButtonHTMLAttributes<HTMLButtonElement>' },
   { slug: 'magnet-tabs', exports: ['MagnetTabs'], title: 'Magnet Tabs', category: 'Effects', description: 'Pill tabs whose highlight slides toward the pointer.' },
   { slug: 'flip-text', exports: ['FlipText'], title: 'Flip Text', category: 'Effects', description: 'Cycles through words with a letter-by-letter flip.' },

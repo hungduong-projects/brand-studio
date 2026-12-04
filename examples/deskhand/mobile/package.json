@@ -35,5 +35,10 @@
     "verify": "node verify.mjs",
     "store-shots": "node scripts/store-shots.mjs"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "^11.0.8"
+    }
+  }
 }
