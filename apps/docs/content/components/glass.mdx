@@ -1,0 +1,43 @@
+---
+title: Glass
+description: "A clear glass surface with a lit rim, whose edge bends what is behind it."
+---
+
+<Preview name="glass/default" />
+
+## Installation
+
+<Install name="Glass" />
+
+## Usage
+
+```tsx
+import { Glass } from '@brand-studio/ui';
+```
+
+```tsx
+<Glass as="nav" shape="pill">…</Glass>
+<Glass depth="panel">…</Glass>
+```
+
+The look lives in CSS, so any element can wear it without the component:
+
+```html
+<div class="bs-glass" data-shape="pill">…</div>
+```
+
+Tune it with tokens on the element or any ancestor: `--bs-glass-tint`, `--bs-glass-blur`, `--bs-glass-saturate`, `--bs-glass-gain`, `--bs-glass-edge`, `--bs-glass-shine`, `--bs-glass-drop`, `--bs-glass-radius` and `--bs-glass-corner` (try `squircle`).
+
+## Browser support
+
+- Blur, tint, edge and rim work in every current browser.
+- Refraction (the bent edge) draws in Chromium only, where `backdrop-filter` accepts an SVG filter. Safari and Firefox show the same glass without the bend.
+
+## Accessibility
+
+- Glass sits over moving or busy content, so check text contrast against the brightest and darkest spot behind it.
+- When the reader asks for reduced transparency the glass turns solid; with more contrast its edge and tint strengthen; in forced colours it gets a plain border.
+
+## API Reference
+
+<Props name="Glass" />

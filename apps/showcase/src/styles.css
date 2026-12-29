@@ -1,0 +1,6 @@
+body { margin: 0; }
+.skip-link { position: fixed; z-index: 40; top: .5rem; left: .5rem; padding: 1rem; background: var(--bs-accent); color: var(--bs-on-accent) !important; transform: translateY(-200%); }
+.skip-link:focus { transform: none; }
+.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem; border-top: 1px solid var(--bs-line); padding-block: 2rem; font-size: .8rem; }
+.site-footer p { margin: 0; color: var(--bs-muted); max-width: 55ch; }
+.site-footer a { padding-block: .7rem; }
