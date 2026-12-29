@@ -1,0 +1,24 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      npm:
+        patterns: ["*"]
+        # A major version gets its own PR, so one migration does not fail the whole group.
+        update-types: ["minor", "patch"]
+    ignore:
+      # 5.6 pins a beta TypeScript that breaks the docs props table; lift once a release uses a stable one.
+      - dependency-name: fumadocs-typescript
+        versions: [">=5.6.0"]
+    open-pull-requests-limit: 5
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      github-actions:
+        patterns: ["*"]
+    open-pull-requests-limit: 5

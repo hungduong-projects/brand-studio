@@ -1,0 +1,2 @@
+# Advisories with no patched release. One ID per line, then why it stays.
+# The audit gate fails again as soon as npm can fix an entry in range.

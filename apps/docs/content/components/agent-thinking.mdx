@@ -1,0 +1,37 @@
+---
+title: Agent Thinking
+description: "A small orb of ink dots with a status line beside it, for an agent that is idle, listening, thinking or speaking."
+---
+
+<Preview name="agent-thinking/default" />
+
+## Installation
+
+<Install name="AgentThinking" />
+
+## Usage
+
+```tsx
+import { AgentThinking } from '@brand-studio/ui';
+```
+
+```tsx
+<AgentThinking state="thinking" label="Comparing roast notes" />
+```
+
+## Examples
+
+### Sizes
+
+`size` sets the orb's width in pixels. Below 64 pixels it draws fewer dots so it stays crisp next to text.
+
+<Preview name="agent-thinking/sizes" />
+
+## Accessibility
+
+- The component has `role="status"`. With `label` it shows and announces that text; without it, screen readers hear the state name.
+- Each state has its own shape and motion, so it does not rely on colour alone. The orb pauses off screen. Under reduced motion the dots hold still and the label stays.
+
+## API Reference
+
+<Props name="AgentThinking" />
