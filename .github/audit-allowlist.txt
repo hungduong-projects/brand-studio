@@ -8,3 +8,9 @@ GHSA-g3hv-75wg-m249 minimatch <11.0.1 (examples/deskhand/mobile, through glob 13
 GHSA-4x64-245j-54h4 css-what <8.1.0 (examples/deskhand/mobile, through react-native-svg 15.16 and css-select 5, which need css-what ^6.1.0): the fix is only in 8.1.0, no patched 6.x release.
 GHSA-2xp8-p559-r942 css-what <8.1.0 (examples/deskhand/mobile, through react-native-svg 15.16 and css-select 5, which need css-what ^6.1.0): the fix is only in 8.1.0, no patched 6.x release.
 GHSA-9j36-46c5-8qff css-what <8.1.0 (examples/deskhand/mobile, through react-native-svg 15.16 and css-select 5, which need css-what ^6.1.0): the fix is only in 8.1.0, no patched 6.x release.
+GHSA-42h4-gpjh-8xhf domutils >=1.3.0 <=4.0.2 (examples/deskhand/mobile, through react-native-svg 15.16 and css-select 5, which need domutils ^3.0.1): the fix is only in 4.1.0, no patched 3.x release.
+GHSA-qx47-vpjg-465w domutils >=3.1.0 <=4.0.2 (examples/deskhand/mobile, through react-native-svg 15.16 and css-select 5, which need domutils ^3.0.1): the fix is only in 4.1.0, no patched 3.x release.
+GHSA-f3vc-4w2g-4762 domutils >=1.1.0 <=4.0.2 (examples/deskhand/mobile, through react-native-svg 15.16 and css-select 5, which need domutils ^3.0.1): the fix is only in 4.1.0, no patched 3.x release.
+GHSA-5pwf-qwq7-cwxj domutils >=1.0.0 <=4.0.2 (examples/deskhand/mobile, through react-native-svg 15.16 and css-select 5, which need domutils ^3.0.1): the fix is only in 4.1.0, no patched 3.x release.
+GHSA-pvqx-4ghw-x6gp domutils >=1.5.0 <=4.0.2 (examples/deskhand/mobile, through react-native-svg 15.16 and css-select 5, which need domutils ^3.0.1): the fix is only in 4.1.0, no patched 3.x release.
+GHSA-67qx-9g9r-35qr domutils >=2.8.0 <=4.0.2 (examples/deskhand/mobile, through react-native-svg 15.16 and css-select 5, which need domutils ^3.0.1): the fix is only in 4.1.0, no patched 3.x release.
